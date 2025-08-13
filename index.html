@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo de Perfumes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🌸 Catálogo de Perfumes</h1>
+  </header>
+
+  <section class="filtros">
+    <label>Categoría:
+      <select id="categoria">
+        <option value="todos">Todos</option>
+        <option value="Masculino">Masculino</option>
+        <option value="Femenino">Femenino</option>
+        <option value="Unisex">Unisex</option>
+      </select>
+    </label>
+
+    <label>Tipo de cliente:
+      <select id="cliente">
+        <option value="normal">Normal</option>
+        <option value="premium">Premium</option>
+      </select>
+    </label>
+
+    <button onclick="mostrarPerfumes()">Filtrar</button>
+  </section>
+
+  <main id="catalogo" class="catalogo">
+    <div class="card" data-categoria="Masculino" data-precio="50" data-stock="5">
+      <img src="PERFUMEAQUA.jpg" alt="Aqua Blue" />
+      <h3>Aqua Blue</h3>
+      <p><strong>Masculino</strong></p>
+      <p class="precio"></p>
+      <p class="stock-info"></p>
+      <div class="stock-buttons">
+        <button onclick="cambiarStock(this, -1)">-</button>
+        <button onclick="cambiarStock(this, 1)">+</button>
+      </div>
+    </div>
+
+    <div class="card" data-categoria="Femenino" data-precio="45" data-stock="0">
+      <img src="PERFUMEPINK.jpeg" alt="Pink Blossom" />
+      <h3>Pink Blossom</h3>
+      <p><strong>Femenino</strong></p>
+      <p class="precio"></p>
+      <p class="stock-info"></p>
+      <div class="stock-buttons">
+        <button onclick="cambiarStock(this, -1)">-</button>
+        <button onclick="cambiarStock(this, 1)">+</button>
+      </div>
+    </div>
+
+    <div class="card" data-categoria="Unisex" data-precio="60" data-stock="3">
+      <img src="PERFUMECITRUS.jpg" alt="Citrus Mix" />
+      <h3>Citrus Mix</h3>
+      <p><strong>Unisex</strong></p>
+      <p class="precio"></p>
+      <p class="stock-info"></p>
+      <div class="stock-buttons">
+        <button onclick="cambiarStock(this, -1)">-</button>
+        <button onclick="cambiarStock(this, 1)">+</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Catálogo de Perfumes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
